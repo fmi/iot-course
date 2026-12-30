@@ -5,7 +5,7 @@ description = ""
 authors = [
     { name = "pgenevski", email = "pavel.genevski@gmail.com" },
 ]
-requires-python = ">=3.11,<4.0"
+requires-python = ">=3.13,<4.0"
 dependencies = [
     "dask[complete]>=2026.8.0,<2027.0.0",
     "jupyter>=1.1.1,<2.0.0",
@@ -19,3 +19,6 @@ dependencies = [
 
 [tool.uv]
 package = false
+constraint-dependencies = [
+    "soupsieve>=4.0.0",
+]
